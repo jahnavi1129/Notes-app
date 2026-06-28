@@ -1,0 +1,25 @@
+# 📝 React Notes App
+
+A simple and responsive Notes App built using React, HTML, CSS, and JavaScript. This application helps users create, edit, delete, and organize their notes efficiently through an intuitive and user-friendly interface.
+
+## Features
+- 📝 Create new notes
+- ✏️ Edit existing notes
+- 🗑️ Delete notes
+- 📋 View and organize notes
+- 📱 Responsive design
+- ⚡ Fast and easy-to-use interface
+
+## Technologies Used
+- React
+- JavaScript (ES6+)
+- HTML5
+- CSS3
+
+## Learning Outcomes
+- React Components
+- useState Hook
+- Event Handling
+- State Management
+- Array Methods (`map`, `filter`)
+- Responsive UI Design
